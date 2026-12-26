@@ -16,7 +16,7 @@
   <a href="https://sonarcloud.io/summary/overall?id=bee-san_kanji_anki">
     <img alt="SonarCloud code smells" src="https://sonarcloud.io/api/project_badges/measure?project=bee-san_kanji_anki&metric=code_smells">
   </a>
-  <a href="https://discord.skerritt.blog"><img alt="Discord" src="https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord"></a>
+  <a href="https://characterdictionary.tokyo/discord"><img alt="Discord" src="https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord"></a>
 </p>
 
 <p align="center">
